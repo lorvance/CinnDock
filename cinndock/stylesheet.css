@@ -1,0 +1,106 @@
+/* This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
+ * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/. */
+.cinndock {
+    padding: 0 14px;
+    border: 1px solid rgba(220, 220, 220, 0.24);
+    border-radius: 34px;
+    background-color: rgba(15, 15, 15, 0.68);
+    box-shadow: 0 3px 9px rgba(0, 0, 0, 0.48);
+}
+.cinndock:glass {
+    background-blur: 7px;
+}
+.cinndock-divider {
+    width: 1px;
+    height: 28px;
+    background-color: rgba(180, 208, 230, 0.36);
+}
+.cinndock-button {
+    margin: 7px 0;
+    border-radius: 14px;
+    color: #e8efff;
+}
+.cinndock-button:hover, .cinndock-button:focus {
+    background-color: rgba(172, 201, 255, 0.19);
+}
+.cinndock-button:active-window {
+    background-color: rgba(134, 184, 255, 0.08);
+}
+.cinndock-button:checked {
+    background-color: rgba(172, 201, 255, 0.28);
+}
+.cinndock-button:utility {
+    background-color: rgba(218, 230, 255, 0.07);
+}
+.cinndock-button:utility:hover, .cinndock-button:utility:focus {
+    background-color: rgba(172, 201, 255, 0.22);
+}
+.cinndock-count {
+    color: #ffffff;
+    background-color: #c8304a;
+    border-radius: 8px;
+    padding: 0 4px;
+    min-width: 8px;
+    font-size: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+.cinndock-indicator {
+    width: 4px;
+    height: 4px;
+    margin-bottom: 1px;
+    border-radius: 2px;
+    background-color: #64aaff;
+}
+.cinndock-indicator:unread {
+    background-color: #ff526b;
+}
+.cinndock-popup .popup-menu-content {
+    padding: 6px;
+}
+.cinndock-popup .popup-menu-item {
+    border-radius: 7px;
+}
+.cinndock-search {
+    margin: 3px 6px;
+    min-width: 245px;
+}
+
+.cinndock-preview {
+    spacing: 8px;
+    padding: 8px;
+    border: 1px solid rgba(220, 220, 220, 0.25);
+    border-radius: 18px;
+    background-color: rgba(22, 24, 31, 0.96);
+    color: #e8efff;
+}
+.cinndock-preview-card {
+    spacing: 5px;
+}
+.cinndock-preview-card StLabel {
+    font-size: 11px;
+}
+
+.cinndock-preview-open {
+    border-radius: 12px;
+    padding: 4px;
+}
+.cinndock-preview-open:hover {
+    background-color: rgba(180, 205, 255, 0.16);
+}
+.cinndock-preview-close {
+    background-color: #ff6058;
+    color: #47120e;
+    border: 1px solid rgba(0, 0, 0, 0.22);
+    border-radius: 12px;
+    width: 19px;
+    height: 19px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    margin: 3px;
+}
+.cinndock-preview-close:hover {
+    background-color: #ff817a;
+    color: #250800;
+}

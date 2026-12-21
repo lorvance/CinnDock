@@ -1,0 +1,108 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\nLanguage: ru\n"
+
+msgid "Applications"
+msgstr "Приложения"
+
+msgid "Home folders"
+msgstr "Домашние папки"
+
+msgid "New window"
+msgstr "Новое окно"
+
+msgid "Unpin"
+msgstr "Открепить"
+
+msgid "Move left"
+msgstr "Сдвинуть влево"
+
+msgid "Move right"
+msgstr "Сдвинуть вправо"
+
+msgid "Pin"
+msgstr "Закрепить"
+
+msgid "Configure dock…"
+msgstr "Настроить док…"
+
+msgid "Close windows"
+msgstr "Закрыть окна"
+
+msgid "Find and pin an application"
+msgstr "Найти и закрепить приложение"
+
+msgid "Find an application"
+msgstr "Найти приложение"
+
+msgid "No applications found"
+msgstr "Приложения не найдены"
+
+msgid "Enter a name to search"
+msgstr "Введите название для поиска"
+
+msgid "Pin application…"
+msgstr "Закрепить приложение…"
+
+msgid "Home"
+msgstr "Домашняя папка"
+
+msgid "Documents"
+msgstr "Документы"
+
+msgid "Downloads"
+msgstr "Загрузки"
+
+msgid "Pictures"
+msgstr "Изображения"
+
+msgid "Music"
+msgstr "Музыка"
+
+msgid "Videos"
+msgstr "Видео"
+
+msgid "Dock visibility"
+msgstr "Видимость дока"
+
+msgid "Always show"
+msgstr "Всегда показывать"
+
+msgid "Hide when windows overlap"
+msgstr "Скрывать при перекрытии окнами"
+
+msgid "Auto-hide"
+msgstr "Автоскрытие"
+
+msgid "Icon size"
+msgstr "Размер значков"
+
+msgid "Icon spacing"
+msgstr "Расстояние между значками"
+
+msgid "Magnify icons on hover"
+msgstr "Увеличивать значки при наведении"
+
+msgid "Show windows on the current workspace only"
+msgstr "Показывать окна только текущего рабочего стола"
+
+msgid "Show unpinned running applications"
+msgstr "Показывать незакреплённые запущенные приложения"
+
+msgid "Show home folders menu"
+msgstr "Показывать меню домашних папок"
+
+msgid "Show application search button"
+msgstr "Показывать кнопку поиска приложений"
+
+msgid "Show window previews on hover"
+msgstr "Предпросмотр окон при наведении"
+
+msgid "Show notification counts"
+msgstr "Показывать число уведомлений"
+
+msgid "Dock corner radius"
+msgstr "Скругление дока"
+
+msgid "A Cinnamon dock with pinned applications and window grouping"
+msgstr "Док для Cinnamon с закреплёнными приложениями и группировкой окон"
+

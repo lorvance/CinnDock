@@ -1,0 +1,78 @@
+{
+  "pins": {
+    "type": "generic",
+    "default": []
+  },
+  "visibility-mode": {
+    "type": "combobox",
+    "default": "overlap",
+    "description": "Dock visibility",
+    "options": {
+      "Always show": "always",
+      "Hide when windows overlap": "overlap",
+      "Auto-hide": "auto"
+    }
+  },
+  "icon-size": {
+    "type": "spinbutton",
+    "default": 28,
+    "min": 16,
+    "max": 72,
+    "step": 1,
+    "units": "px",
+    "description": "Icon size"
+  },
+  "spacing": {
+    "type": "spinbutton",
+    "default": 7,
+    "min": 0,
+    "max": 20,
+    "step": 1,
+    "units": "px",
+    "description": "Icon spacing"
+  },
+  "zoom": {
+    "type": "switch",
+    "default": true,
+    "description": "Magnify icons on hover"
+  },
+  "only-active-workspace": {
+    "type": "switch",
+    "default": true,
+    "description": "Show windows on the current workspace only"
+  },
+  "show-running": {
+    "type": "switch",
+    "default": false,
+    "description": "Show unpinned running applications"
+  },
+  "show-home": {
+    "type": "switch",
+    "default": false,
+    "description": "Show home folders menu"
+  },
+  "show-launcher": {
+    "type": "switch",
+    "default": false,
+    "description": "Show application search button"
+  },
+  "show-previews": {
+    "type": "switch",
+    "default": true,
+    "description": "Show window previews on hover"
+  },
+  "show-count": {
+    "type": "switch",
+    "default": true,
+    "description": "Show notification counts"
+  },
+  "corner-radius": {
+    "type": "spinbutton",
+    "default": 34,
+    "min": 0,
+    "max": 40,
+    "step": 1,
+    "units": "px",
+    "description": "Dock corner radius"
+  }
+}
