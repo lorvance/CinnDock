@@ -2,6 +2,6 @@
   "uuid": "cinndock",
   "name": "CinnDock",
   "description": "A Cinnamon dock with pinned applications and window grouping",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "max-instances": -1
 }

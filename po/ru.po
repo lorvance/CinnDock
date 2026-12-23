@@ -28,6 +28,18 @@ msgstr "Настроить док…"
 msgid "Close windows"
 msgstr "Закрыть окна"
 
+msgid "Minimize"
+msgstr "Скрыть"
+
+msgid "Maximize"
+msgstr "Развернуть"
+
+msgid "Restore"
+msgstr "Восстановить"
+
+msgid "Close"
+msgstr "Закрыть"
+
 msgid "Find and pin an application"
 msgstr "Найти и закрепить приложение"
 
@@ -81,6 +93,9 @@ msgstr "Расстояние между значками"
 
 msgid "Magnify icons on hover"
 msgstr "Увеличивать значки при наведении"
+
+msgid "Magnification size"
+msgstr "Размер увеличения"
 
 msgid "Show windows on the current workspace only"
 msgstr "Показывать окна только текущего рабочего стола"

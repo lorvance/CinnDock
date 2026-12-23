@@ -1,27 +1,31 @@
 /* This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0.
  * If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/. */
 .cinndock {
-    padding: 0 14px;
-    border: 1px solid rgba(220, 220, 220, 0.24);
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.22);
     border-radius: 34px;
-    background-color: rgba(15, 15, 15, 0.68);
-    box-shadow: 0 3px 9px rgba(0, 0, 0, 0.48);
+    background-color: rgba(48, 50, 58, 0.44);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.36);
 }
 .cinndock:glass {
-    background-blur: 7px;
+    background-blur: 18px;
 }
 .cinndock-divider {
     width: 1px;
     height: 28px;
-    background-color: rgba(180, 208, 230, 0.36);
+    background-color: rgba(255, 255, 255, 0.26);
 }
 .cinndock-button {
-    margin: 7px 0;
+    margin: 0;
+    padding: 0;
     border-radius: 14px;
     color: #e8efff;
 }
 .cinndock-button:hover, .cinndock-button:focus {
     background-color: rgba(172, 201, 255, 0.19);
+}
+.cinndock-button:magnified:hover, .cinndock-button:magnified:focus {
+    background-color: transparent;
 }
 .cinndock-button:active-window {
     background-color: rgba(134, 184, 255, 0.08);
@@ -69,10 +73,10 @@
 .cinndock-preview {
     spacing: 8px;
     padding: 8px;
-    border: 1px solid rgba(220, 220, 220, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.22);
     border-radius: 18px;
-    background-color: rgba(22, 24, 31, 0.96);
-    color: #e8efff;
+    background-color: rgba(48, 50, 58, 0.68);
+    color: #f0f4ff;
 }
 .cinndock-preview-card {
     spacing: 5px;
